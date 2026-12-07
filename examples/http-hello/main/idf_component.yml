@@ -1,4 +1,4 @@
 dependencies:
-  # In your own project: vooteleaer/vork-lite: { git: "https://github.com/vooteleaer/vork-lite.git", version: "v0.8.0" }
+  # In your own project: vooteleaer/vork-lite: { git: "https://github.com/vooteleaer/vork-lite.git", version: "v0.9.0" }
   vooteleaer/vork-lite:
     path: ../../..

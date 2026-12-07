@@ -1,4 +1,4 @@
-version: "0.8.0"
+version: "0.9.0"
 description: "vØrk Lite: an ESP32 as a Lite node of vØrk, the serverless identity-addressed network on WireGuard"
 url: "https://github.com/vooteleaer/vork-lite"
 repository: "https://github.com/vooteleaer/vork-lite.git"
